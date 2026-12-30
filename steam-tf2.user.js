@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Steam Ukraine · TF2 key calculator
 // @namespace    lts.asia
-// @version      1.2.1
+// @version      1.2.2
 // @license      MIT
 // @copyright    2026 paparei
 // @description  Choose a Steam store region or detect it automatically. Hover prices for TF2 key costs in USD or VND and wallet credit.
@@ -19,6 +19,8 @@
 // @noframes
 // @run-at       document-idle
 // ==/UserScript==
+// Independent implementation based on the concept of Steam UAH - TF2 Key Calculator by Lithia:
+// https://microsoftedge.microsoft.com/addons/detail/steam-uah-tf2-key-calcu/fangobmmhgakpgpedogjlgmlilaphfge?hl=fr
 (() => {
   'use strict';
   const mann = 'https://mannco.store/item/440-mann-co-supply-crate-key';
