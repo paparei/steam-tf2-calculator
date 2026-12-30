@@ -1,7 +1,9 @@
 // ==UserScript==
 // @name         Steam Ukraine · TF2 key calculator
 // @namespace    lts.asia
-// @version      1.2.0
+// @version      1.2.1
+// @license      MIT
+// @copyright    2026 paparei
 // @description  Choose a Steam store region or detect it automatically. Hover prices for TF2 key costs in USD or VND and wallet credit.
 // @description:vi Chọn khu vực Steam hoặc tự động nhận diện. Di chuột lên giá để xem chi phí mua key TF2 bằng VND hoặc USD và số dư ví.
 // @match        https://store.steampowered.com/app/*
